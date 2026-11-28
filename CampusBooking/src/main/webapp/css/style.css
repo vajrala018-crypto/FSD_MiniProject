@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#f4f6fb;color:#222}
+nav{background:#1f3a8a;color:#fff;padding:12px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-size:18px;margin-right:auto}
+nav a{color:#fff;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.container{max-width:960px;margin:24px auto;padding:0 16px}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.1);margin-bottom:20px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:8px 10px;border-bottom:1px solid #e3e6ee;text-align:left;font-size:14px}
+th{background:#eef1f8}
+label{display:block;margin-top:12px;font-weight:600}
+input,select,textarea{width:100%;padding:8px;margin-top:4px;border:1px solid #bbb;border-radius:4px}
+button,.btn{background:#1f3a8a;color:#fff;border:0;padding:8px 14px;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-block;font-size:14px}
+button.red{background:#c0392b}button.green{background:#1e8449}
+form.inline{display:inline;margin:0}
+.error{background:#fdecea;color:#b71c1c;padding:10px;border-radius:4px;margin-bottom:10px}
+.msg{background:#e8f5e9;color:#1b5e20;padding:10px;border-radius:4px;margin-bottom:10px}
+.st{padding:2px 8px;border-radius:10px;font-size:12px;font-weight:600}
+.PENDING{background:#fff3cd}.APPROVED{background:#d4edda}.REJECTED,.CANCELLED{background:#f8d7da}
+.login-box{max-width:380px;margin:60px auto}
